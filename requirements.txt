@@ -1,0 +1,9 @@
+aiosqlite
+fastapi
+passlib[bcrypt]
+pydantic
+pydantic-settings
+python-jose[cryptography]
+python-multipart
+sqlalchemy
+uvicorn[standard]
